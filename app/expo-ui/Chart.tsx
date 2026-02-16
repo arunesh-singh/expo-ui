@@ -15,7 +15,7 @@ import React, { useState } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 
 import HeadingText from "@/components/HeadingText";
-import MonoText from "../../components/MonoText";
+import MonoText from "@/components/MonoText";
 
 const salesData: ChartDataPoint[] = [
   { x: "Jan", y: 15 },
