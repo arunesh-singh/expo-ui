@@ -112,6 +112,141 @@ export default function HomeScreen() {
             <Text>Open Button Screen</Text>
           </Button>
         </Link>
+        <Link href="/expo-ui/Chart" asChild>
+          <Button>
+            <Text>Open Chart Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/ColorPicker" asChild>
+          <Button>
+            <Text>Open Color Picker Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/ContentTransition" asChild>
+          <Button>
+            <Text>Open Content Transition Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/ContextMenu" asChild>
+          <Button>
+            <Text>Open Context Menu Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/DatePicker" asChild>
+          <Button>
+            <Text>Open Date Picker Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Form" asChild>
+          <Button>
+            <Text>Open Form Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Gauge" asChild>
+          <Button>
+            <Text>Open Gauge Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/GlassEffect" asChild>
+          <Button>
+            <Text>Open Glass Effect Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Grid" asChild>
+          <Button>
+            <Text>Open Grid Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/HostIgnoreSafeAreaKeyboard" asChild>
+          <Button>
+            <Text>Open Host Ignore SafeArea Keyboard Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/HostRNView" asChild>
+          <Button>
+            <Text>Open Host RN View Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Image" asChild>
+          <Button>
+            <Text>Open Image Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/MatchedGeometryEffect" asChild>
+          <Button>
+            <Text>Open Matched Geometry Effect Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Menu" asChild>
+          <Button>
+            <Text>Open Menu Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Modifiers" asChild>
+          <Button>
+            <Text>Open Modifiers Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Picker" asChild>
+          <Button>
+            <Text>Open Picker Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Popover" asChild>
+          <Button>
+            <Text>Open Popover Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Progress" asChild>
+          <Button>
+            <Text>Open Progress Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/RTL" asChild>
+          <Button>
+            <Text>Open RTL Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Section" asChild>
+          <Button>
+            <Text>Open Section Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Shape" asChild>
+          <Button>
+            <Text>Open Shape Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/ShareLink" asChild>
+          <Button>
+            <Text>Open Share Link Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Slider" asChild>
+          <Button>
+            <Text>Open Slider Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Stepper" asChild>
+          <Button>
+            <Text>Open Stepper Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Text" asChild>
+          <Button>
+            <Text>Open Text Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/TextInput" asChild>
+          <Button>
+            <Text>Open Text Input Screen</Text>
+          </Button>
+        </Link>
+        <Link href="/expo-ui/Toogle" asChild>
+          <Button>
+            <Text>Open Toggle Screen</Text>
+          </Button>
+        </Link>
 
         <Section title="Settings">
           <Toggle
