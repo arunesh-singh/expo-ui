@@ -7,13 +7,6 @@ export default function TabLayout() {
       screenOptions={{
         headerShown: false,
       }}
-    >
-      <Stack.Screen
-        name="AnimationModifierScreen"
-        options={{
-          title: "AnimationModifierScreen",
-        }}
-      />
-    </Stack>
+    />
   );
 }
