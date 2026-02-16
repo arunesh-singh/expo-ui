@@ -107,6 +107,12 @@ export default function HomeScreen() {
             <Text>Open Bottom Sheet Screen</Text>
           </Button>
         </Link>
+        <Link href="/expo-ui/Button" asChild>
+          <Button>
+            <Text>Open Button Screen</Text>
+          </Button>
+        </Link>
+
         <Section title="Settings">
           <Toggle
             label="Edit Mode"

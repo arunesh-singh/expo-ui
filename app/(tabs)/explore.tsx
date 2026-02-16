@@ -3,9 +3,11 @@ import { Pressable, StyleSheet } from "react-native";
 import ParallaxScrollView from "@/components/parallax-scroll-view";
 import { ThemedText } from "@/components/themed-text";
 import { IconSymbol } from "@/components/ui/icon-symbol";
-import { Link } from "expo-router";
+import { useRouter } from "expo-router";
 
 export default function TabTwoScreen() {
+  const router = useRouter();
+
   return (
     <ParallaxScrollView
       headerBackgroundColor={{ light: "#D0D0D0", dark: "#353636" }}
@@ -18,11 +20,9 @@ export default function TabTwoScreen() {
         />
       }
     >
-      <Link href="/expo-ui/BottomSheet">
-        <Pressable>
-          <ThemedText>Open Bottom Sheet</ThemedText>
-        </Pressable>
-      </Link>
+      <Pressable onPress={() => router.push("/expo-ui/BottomSheet")}>
+        <ThemedText>Open Bottom Sheet</ThemedText>
+      </Pressable>
     </ParallaxScrollView>
   );
 }
