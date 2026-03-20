@@ -10,7 +10,7 @@ import { Image, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Page, Section } from "../../components/Page";
 
 export default function ShareLinkScreen() {
-  const [assets] = useAssets([require("../../../assets/images/example1.jpg")]);
+  const [assets] = useAssets([require("../../assets/images/example1.jpg")]);
 
   return (
     <Page>

@@ -72,14 +72,14 @@ export default function GridScreen() {
         "The world is full of breathtaking landscapes, from towering mountains to vast oceans. Each place tells its own story through colors, textures, and light. Photography helps us capture and share these unique perspectives.",
       footer:
         "Discovering nature allows us to reconnect with the world and ourselves.",
-      img: require("../../../assets/images/example1.jpg"),
+      img: require("../../assets/images/example1.jpg"),
     },
     {
       title: "Technology and the Future of Design",
       description:
         "Modern design is deeply influenced by technology. From AI-driven tools to 3D modeling, designers can now explore new levels of creativity. The challenge is to maintain a human touch while embracing innovation.",
       footer: "Good design always serves people — not the other way around.",
-      img: require("../../../assets/images/example2.jpg"),
+      img: require("../../assets/images/example2.jpg"),
     },
   ];
 
